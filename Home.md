@@ -6,7 +6,7 @@ Feel free to use this wiki and create new pages for projects your team is workin
 Here are the bio's for the [[co-chairs]] of this Working Group.
 
 # Goals
-Here is the [[Goals]] for this Working Group
+Here is the [[goals]] for this Working Group
 
 # Meetings
 Any [[Meeting Minutes]] should be recorded here.
